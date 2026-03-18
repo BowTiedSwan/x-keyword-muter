@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>X Keyword Muter</title>
+  <link rel="stylesheet" href="sidepanel.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <h1>Keyword Muter</h1>
+      <p class="subtitle">Paste keywords to mute on X (one per line)</p>
+    </header>
+
+    <div class="input-section">
+      <label for="keywords">Keywords <span class="count" id="wordCount">(0)</span></label>
+      <textarea
+        id="keywords"
+        placeholder="Enter one keyword per line&#10;&#10;crypto scam&#10;spam bot&#10;free giveaway"
+        rows="12"
+      ></textarea>
+    </div>
+
+    <div class="actions">
+      <button type="button" id="muteBtn" class="btn btn-primary">Mute All Keywords</button>
+      <button type="button" id="stopBtn" class="btn btn-danger" style="display: none;">Stop</button>
+    </div>
+
+    <div id="progress" class="progress-section" style="display: none;">
+      <div class="progress-bar-track">
+        <div class="progress-bar-fill" id="progressBar"></div>
+      </div>
+      <p class="progress-text" id="progressText">0 / 0</p>
+    </div>
+
+    <div id="log" class="log-section"></div>
+  </div>
+
+  <script src="sidepanel.js"></script>
+</body>
+</html>
